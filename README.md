@@ -166,6 +166,20 @@ conservés ; « nœud » (*node*), « emplacement » (*location*), « montage »
    `node outils/interface/couverture.js X.Y.Z`, puis `scripts/construire-interface.sh X.Y.Z`.
 5. Tests verts, `CHANGELOG.md`.
 
+## Licence
+
+Licence MIT, texte complet dans [`LICENSE.md`](LICENSE.md). L'avis de copyright d'origine de Pterodactyl
+(« Copyright © Dane Everitt and contributors ») y reste en tête ; la ligne Foolhaven, en dessous, couvre seulement
+l'apport propre de ce dépôt.
+
+- Les fichiers de langue français (`*/lang/fr/`, `1.15.3/resources/lang/fr/`) traduisent les fichiers de langue
+  de Pterodactyl Panel (`resources/lang/en`, copiés dans `*/reference-en/`), et le correctif `1.15.3/correctif/`
+  modifie le code du Panel. Ce sont des œuvres dérivées du Panel, publiées sous la même licence MIT : l'avis de
+  copyright et l'autorisation restent attachés à toutes les copies et à toute partie substantielle de ces fichiers.
+- La traduction 2.x reprend la traduction 1.x (`1.15.3/`) pour les textes identiques.
+- L'apport de Foolhaven (textes traduits, correctif, scripts et tests) est publié sous la même licence MIT.
+- « Pterodactyl® » est une marque de ses auteurs. Ce dépôt n'est pas un projet officiel de Pterodactyl.
+
 ## Contact
 
 Les tickets sont fermés pour l'instant : questions et signalements à `contact@foolhaven.com`.
