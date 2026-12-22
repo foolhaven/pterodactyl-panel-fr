@@ -1,0 +1,239 @@
+[
+  {
+    "note": "Langue du frontend : français (repli sur l’anglais).",
+    "fichier": "resources/scripts/i18n.ts",
+    "avant": "        lng: 'en',",
+    "apres": "        lng: 'fr',"
+  },
+  {
+    "note": "Toujours la langue du Panel (APP_LOCALE), pas celle du compte.",
+    "fichier": "app/Http/Middleware/LanguageMiddleware.php",
+    "avant": "        $this->app->setLocale($request->user()->language ?? config('app.locale', 'en'));",
+    "apres": "        // VF Foolhaven : l’interface est entièrement traduite, la langue choisie sur le compte est ignorée.\n        $this->app->setLocale(config('app.locale', 'fr'));"
+  },
+  {
+    "note": "Titre construit par gabarit.",
+    "fichier": "resources/scripts/components/server/files/FileDropdownMenu.tsx",
+    "avant": "title={`Delete ${file.isFile ? 'Fichier' : 'Dossier'}`}",
+    "apres": "title={`Supprimer le ${file.isFile ? 'fichier' : 'dossier'}`}"
+  },
+  {
+    "note": "Titre construit par gabarit.",
+    "fichier": "resources/scripts/components/server/backups/BackupContextMenu.tsx",
+    "avant": "title={`Delete \"${backup.name}\"`}",
+    "apres": "title={`Supprimer « ${backup.name} »`}"
+  },
+  {
+    "note": "Bouton dans une balise mal formée en amont.",
+    "fichier": "resources/views/admin/servers/view/delete.blade.php",
+    "avant": "Forcibly Delete This Server</button>",
+    "apres": "Forcer la suppression de ce serveur</button>"
+  },
+  {
+    "note": "E-mail en texte brut.",
+    "fichier": "resources/views/vendor/notifications/email-plain.blade.php",
+    "avant": "'Whoops!' : 'Hello!'",
+    "apres": "'Oups !' : 'Bonjour !'"
+  },
+  {
+    "note": "E-mail en texte brut.",
+    "fichier": "resources/views/vendor/notifications/email-plain.blade.php",
+    "avant": "echo 'Regards,',",
+    "apres": "echo 'Cordialement,',"
+  },
+  {
+    "note": "Langue de la page.",
+    "fichier": "resources/views/templates/wrapper.blade.php",
+    "avant": "<html>",
+    "apres": "<html lang=\"fr\">"
+  },
+  {
+    "note": "Langue de la page.",
+    "fichier": "resources/views/layouts/admin.blade.php",
+    "avant": "<html>",
+    "apres": "<html lang=\"fr\">"
+  },
+  {
+    "note": "Langue de la page.",
+    "fichier": "resources/views/vendor/notifications/email.blade.php",
+    "avant": "<html>",
+    "apres": "<html lang=\"fr\">"
+  },
+  {
+    "note": "Dates en français.",
+    "fichier": "resources/scripts/components/dashboard/AccountApiContainer.tsx",
+    "avant": "from 'date-fns';",
+    "apres": "from '@/lib/dates';"
+  },
+  {
+    "note": "Dates en français.",
+    "fichier": "resources/scripts/components/dashboard/ssh/AccountSSHContainer.tsx",
+    "avant": "from 'date-fns';",
+    "apres": "from '@/lib/dates';"
+  },
+  {
+    "note": "Dates en français.",
+    "fichier": "resources/scripts/components/elements/activity/ActivityLogEntry.tsx",
+    "avant": "from 'date-fns';",
+    "apres": "from '@/lib/dates';"
+  },
+  {
+    "note": "Dates en français.",
+    "fichier": "resources/scripts/components/server/backups/BackupRow.tsx",
+    "avant": "from 'date-fns';",
+    "apres": "from '@/lib/dates';"
+  },
+  {
+    "note": "Dates en français.",
+    "fichier": "resources/scripts/components/server/files/FileObjectRow.tsx",
+    "avant": "from 'date-fns';",
+    "apres": "from '@/lib/dates';"
+  },
+  {
+    "note": "Dates en français.",
+    "fichier": "resources/scripts/components/server/schedules/ScheduleEditContainer.tsx",
+    "avant": "from 'date-fns';",
+    "apres": "from '@/lib/dates';"
+  },
+  {
+    "note": "Dates en français.",
+    "fichier": "resources/scripts/components/server/schedules/ScheduleRow.tsx",
+    "avant": "from 'date-fns';",
+    "apres": "from '@/lib/dates';"
+  },
+  {
+    "note": "Repli sur fr : avec fr + en, i18next demande « locale=fr+en » en une requête, refusée par le Panel (journal d’activité vide).",
+    "fichier": "resources/scripts/i18n.ts",
+    "avant": "        fallbackLng: 'en',",
+    "apres": "        fallbackLng: 'fr',"
+  },
+  {
+    "note": "Texte en minuscules non détecté par l’extracteur.",
+    "fichier": "resources/scripts/components/server/schedules/ScheduleRow.tsx",
+    "avant": ": 'never'}",
+    "apres": ": 'jamais'}"
+  },
+  {
+    "note": "Valeur absente.",
+    "fichier": "resources/scripts/components/server/schedules/ScheduleEditContainer.tsx",
+    "avant": ">n/a</span>",
+    "apres": ">—</span>"
+  },
+  {
+    "note": "Valeur absente.",
+    "fichier": "resources/scripts/components/server/console/ServerDetailsBlock.tsx",
+    "avant": "return !match ? 'n/a'",
+    "apres": "return !match ? '—'"
+  },
+  {
+    "note": "Message de console.",
+    "fichier": "resources/scripts/components/server/console/Console.tsx",
+    "avant": "'Transfer has failed.\\u001b[0m'",
+    "apres": "'Le transfert a échoué.\\u001b[0m'"
+  },
+  {
+    "note": "Message de console : état du serveur en français.",
+    "fichier": "resources/scripts/components/server/console/Console.tsx",
+    "avant": "'Serveur marqué comme ' + state + '...\\u001b[0m'",
+    "apres": "'Serveur marqué comme ' + (({ running: 'en marche', offline: 'hors ligne', starting: 'en cours de démarrage', stopping: 'en cours d’arrêt' } as Record<string, string>)[state] ?? state) + '…\\u001b[0m'"
+  },
+  {
+    "note": "Noms français des permissions.",
+    "fichier": "resources/scripts/components/server/users/PermissionRow.tsx",
+    "avant": "import Label from '@/components/elements/Label';",
+    "apres": "import Label from '@/components/elements/Label';\nimport { nomPermission } from '@/lib/permissions-fr';"
+  },
+  {
+    "note": "Noms français des permissions.",
+    "fichier": "resources/scripts/components/server/users/PermissionRow.tsx",
+    "avant": "    {pkey}",
+    "apres": "    {nomPermission(pkey)}"
+  },
+  {
+    "note": "Noms français des permissions.",
+    "fichier": "resources/scripts/components/server/users/EditSubuserModal.tsx",
+    "avant": "import PermissionRow from '@/components/server/users/PermissionRow';",
+    "apres": "import PermissionRow from '@/components/server/users/PermissionRow';\nimport { nomPermission } from '@/lib/permissions-fr';"
+  },
+  {
+    "note": "Noms français des permissions.",
+    "fichier": "resources/scripts/components/server/users/EditSubuserModal.tsx",
+    "avant": "title={key}",
+    "apres": "title={nomPermission(key)}"
+  },
+  {
+    "note": "Noms français des ressources de l’API d’application.",
+    "fichier": "resources/views/admin/api/new.blade.php",
+    "avant": "{{ str_replace('_', ' ', title_case($resource)) }}",
+    "apres": "{{ ['servers' => 'Serveurs', 'nodes' => 'Nœuds', 'allocations' => 'Allocations', 'users' => 'Utilisateurs', 'locations' => 'Emplacements', 'nests' => 'Nests', 'eggs' => 'Eggs', 'database_hosts' => 'Hôtes de bases de données', 'server_databases' => 'Bases de données des serveurs'][$resource] ?? str_replace('_', ' ', title_case($resource)) }}"
+  },
+  {
+    "note": "Noms français des groupes et des permissions de sous-utilisateurs (les clés techniques ne changent pas).",
+    "fichier": "resources/scripts/lib/permissions-fr.ts",
+    "creer": true,
+    "contenu": [
+      "// VF Foolhaven : noms affichés des permissions de sous-utilisateurs. Les clés envoyées à l’API ne changent pas.",
+      "const noms: Record<string, string> = {",
+      "    websocket: 'WebSocket',",
+      "    control: 'Contrôle',",
+      "    user: 'Utilisateurs',",
+      "    file: 'Fichiers',",
+      "    backup: 'Sauvegardes',",
+      "    allocation: 'Allocations',",
+      "    startup: 'Démarrage',",
+      "    database: 'Bases de données',",
+      "    schedule: 'Tâches planifiées',",
+      "    settings: 'Paramètres',",
+      "    activity: 'Activité',",
+      "    connect: 'Connexion',",
+      "    console: 'Console',",
+      "    start: 'Démarrer',",
+      "    stop: 'Arrêter',",
+      "    restart: 'Redémarrer',",
+      "    create: 'Créer',",
+      "    read: 'Voir',",
+      "    update: 'Modifier',",
+      "    delete: 'Supprimer',",
+      "    'read-content': 'Lire le contenu',",
+      "    archive: 'Archiver',",
+      "    sftp: 'SFTP',",
+      "    download: 'Télécharger',",
+      "    restore: 'Restaurer',",
+      "    'docker-image': 'Image Docker',",
+      "    view_password: 'Voir le mot de passe',",
+      "    rename: 'Renommer',",
+      "    reinstall: 'Réinstaller',",
+      "};",
+      "",
+      "export const nomPermission = (cle: string): string => noms[cle] ?? cle;"
+    ]
+  },
+  {
+    "note": "Dates en français : enveloppe de date-fns avec la locale fr.",
+    "fichier": "resources/scripts/lib/dates.ts",
+    "creer": true,
+    "contenu": [
+      "// VF Foolhaven : fonctions de date-fns utilisées par le Panel, avec la locale française.",
+      "import {",
+      "    differenceInHours,",
+      "    format as formatOriginal,",
+      "    formatDistanceToNow as distanceOriginale,",
+      "    formatDistanceToNowStrict as distanceStricteOriginale,",
+      "} from 'date-fns';",
+      "import { fr } from 'date-fns/locale';",
+      "",
+      "type UneDate = Date | number;",
+      "",
+      "export { differenceInHours };",
+      "",
+      "export const format = (date: UneDate, gabarit: string, options?: Parameters<typeof formatOriginal>[2]) =>",
+      "    formatOriginal(date, gabarit, { locale: fr, ...options });",
+      "",
+      "export const formatDistanceToNow = (date: UneDate, options?: Parameters<typeof distanceOriginale>[1]) =>",
+      "    distanceOriginale(date, { locale: fr, ...options });",
+      "",
+      "export const formatDistanceToNowStrict = (date: UneDate, options?: Parameters<typeof distanceStricteOriginale>[1]) =>",
+      "    distanceStricteOriginale(date, { locale: fr, ...options });"
+    ]
+  }
+]
