@@ -1,0 +1,330 @@
+[
+ {
+  "en": "{0} of {1} backups have been created for this server.",
+  "fr": "{0} sur {1} sauvegardes ont été créées pour ce serveur."
+ },
+ {
+  "en": "{0} of {1} databases have been allocated to this server.",
+  "fr": "{0} sur {1} bases de données ont été attribuées à ce serveur."
+ },
+ {
+  "en": "You are currently using {0} of {1} allowed allocations for this server.",
+  "fr": "Vous utilisez actuellement {0} sur {1} allocations autorisées pour ce serveur."
+ },
+ {
+  "en": "{0} is being created.",
+  "fr": "{0} est en cours de création."
+ },
+ {
+  "en": "{0} is ready to use.",
+  "fr": "{0} est prête à l’emploi."
+ },
+ {
+  "en": "{0} is available.",
+  "fr": "{0} est disponible."
+ },
+ {
+  "en": "{0} has been removed.",
+  "fr": "{0} a été supprimée."
+ },
+ {
+  "en": "{0} is being restored.",
+  "fr": "{0} est en cours de restauration."
+ },
+ {
+  "en": "{0} no longer has access to this server.",
+  "fr": "{0} n’a plus accès à ce serveur."
+ },
+ {
+  "en": "{0} has been invited.",
+  "fr": "{0} a été invité."
+ },
+ {
+  "en": "Unable to upload {0}.",
+  "fr": "Impossible d’envoyer {0}."
+ },
+ {
+  "en": "Delete {0} API key",
+  "fr": "Supprimer la clé API {0}"
+ },
+ {
+  "en": "More actions for {0}",
+  "fr": "Autres actions pour {0}"
+ },
+ {
+  "en": "View {0} connection details",
+  "fr": "Informations de connexion de {0}"
+ },
+ {
+  "en": "Cancel upload of {0}",
+  "fr": "Annuler l’envoi de {0}"
+ },
+ {
+  "en": "Notes for {0}",
+  "fr": "Notes de {0}"
+ },
+ {
+  "en": "Delete allocation {0}",
+  "fr": "Supprimer l’allocation {0}"
+ },
+ {
+  "en": "Select all {0} permissions",
+  "fr": "Sélectionner toutes les permissions {0}"
+ },
+ {
+  "en": "Modify permissions for {0}",
+  "fr": "Modifier les permissions de {0}"
+ },
+ {
+  "en": "View permissions for {0}",
+  "fr": "Voir les permissions de {0}"
+ },
+ {
+  "en": "{0} files are uploading, click to view",
+  "fr": "{0} fichiers en cours d’envoi, cliquez pour voir"
+ },
+ {
+  "en": "Settings for {0} have been updated.",
+  "fr": "Les réglages de {0} ont été modifiés."
+ },
+ {
+  "en": "All unassigned allocations for {0} have been deleted.",
+  "fr": "Toutes les allocations libres de {0} ont été supprimées."
+ },
+ {
+  "en": "You see {0} until you stop the preview; nobody else does.",
+  "fr": "Vous voyez {0} jusqu’à l’arrêt de l’aperçu ; personne d’autre ne le voit."
+ },
+ {
+  "en": "Unable to upload {0}",
+  "fr": "Impossible d’envoyer {0}"
+ },
+ {
+  "en": "Delete {0}",
+  "fr": "Supprimer {0}"
+ },
+ {
+  "en": "Edit {0}",
+  "fr": "Modifier {0}"
+ },
+ {
+  "en": "Import {0}",
+  "fr": "Importer {0}"
+ },
+ {
+  "en": "Replace {0}",
+  "fr": "Remplacer {0}"
+ },
+ {
+  "en": "Enable {0}",
+  "fr": "Activer {0}"
+ },
+ {
+  "en": "Detach {0}",
+  "fr": "Détacher {0}"
+ },
+ {
+  "en": "Linked to {0}",
+  "fr": "Lié à {0}"
+ },
+ {
+  "en": "Admin · Database Host · {0}",
+  "fr": "Administration · Hôte de bases de données · {0}"
+ },
+ {
+  "en": "Admin · Location · {0}",
+  "fr": "Administration · Emplacement · {0}"
+ },
+ {
+  "en": "Admin · Mount · {0}",
+  "fr": "Administration · Montage · {0}"
+ },
+ {
+  "en": "Admin · User · {0}",
+  "fr": "Administration · Utilisateur · {0}"
+ },
+ {
+  "en": "Admin · {0}",
+  "fr": "Administration · {0}"
+ },
+ {
+  "en": "Node #{0}",
+  "fr": "Nœud n° {0}"
+ },
+ {
+  "en": "Egg #{0}",
+  "fr": "Egg n° {0}"
+ },
+ {
+  "en": "Wings {0}",
+  "fr": "Wings {0}"
+ },
+ {
+  "en": "Move item {0} up",
+  "fr": "Monter l’élément {0}"
+ },
+ {
+  "en": "Move item {0} down",
+  "fr": "Descendre l’élément {0}"
+ },
+ {
+  "en": "Remove item {0}",
+  "fr": "Retirer l’élément {0}"
+ },
+ {
+  "en": "Stored: {0} - enter a new value to replace it",
+  "fr": "Enregistré : {0} — saisissez une nouvelle valeur pour le remplacer"
+ },
+ {
+  "en": "Select all unassigned allocations on {0}",
+  "fr": "Sélectionner toutes les allocations libres de {0}"
+ },
+ {
+  "en": "Select allocation {0}:{1}",
+  "fr": "Sélectionner l’allocation {0}:{1}"
+ },
+ {
+  "en": "Alias for {0}:{1}",
+  "fr": "Alias de {0}:{1}"
+ },
+ {
+  "en": "Delete IP block {0}",
+  "fr": "Supprimer le bloc d’IP {0}"
+ },
+ {
+  "en": "Place this file in your daemon's root directory (usually",
+  "fr": "Placez ce fichier dans le dossier racine de votre démon (généralement"
+ },
+ {
+  "en": "{0} has been created.",
+  "fr": "Création de {0} terminée."
+ },
+ {
+  "en": "{0} has been updated.",
+  "fr": "Modification de {0} terminée."
+ },
+ {
+  "en": "{0} has been deleted.",
+  "fr": "Suppression de {0} terminée."
+ },
+ {
+  "en": "{0} has been added from the catalog.",
+  "fr": "{0} a été ajouté depuis le catalogue."
+ },
+ {
+  "en": "{0} has been imported from the uploaded file.",
+  "fr": "{0} a été importé depuis le fichier envoyé."
+ },
+ {
+  "en": "{0} has a new install script.",
+  "fr": "{0} a un nouveau script d’installation."
+ },
+ {
+  "en": "{0} has been updated from the uploaded file.",
+  "fr": "{0} a été mis à jour depuis le fichier envoyé."
+ },
+ {
+  "en": "{0} has been installed.",
+  "fr": "{0} a été installée."
+ },
+ {
+  "en": "{0} has been enabled.",
+  "fr": "{0} a été activée."
+ },
+ {
+  "en": "{0} has been disabled.",
+  "fr": "{0} a été désactivée."
+ },
+ {
+  "en": "{0} has been detached from this mount.",
+  "fr": "{0} a été détaché de ce montage."
+ },
+ {
+  "en": "{0} has updated build settings.",
+  "fr": "Les réglages de construction de {0} ont été modifiés."
+ },
+ {
+  "en": "{0} has updated startup settings.",
+  "fr": "Les réglages de démarrage de {0} ont été modifiés."
+ },
+ {
+  "en": "{0} has a new password.",
+  "fr": "{0} a un nouveau mot de passe."
+ },
+ {
+  "en": "{0} has been mounted to this server.",
+  "fr": "{0} a été monté sur ce serveur."
+ },
+ {
+  "en": "{0} has been unmounted from this server.",
+  "fr": "{0} a été retiré de ce serveur."
+ },
+ {
+  "en": "{0} settings updated",
+  "fr": "Réglages {0} modifiés"
+ },
+ {
+  "en": "{0} settings have been updated.",
+  "fr": "Les réglages {0} ont été modifiés."
+ },
+ {
+  "en": "{0} is now active.",
+  "fr": "{0} est maintenant actif."
+ },
+ {
+  "en": "{0} extensions need attention",
+  "fr": "{0} extensions demandent votre attention"
+ },
+ {
+  "en": "{0} files are larger than the {1} MiB upload limit.",
+  "fr": "{0} fichiers dépassent la limite d’envoi de {1} Mio."
+ },
+ {
+  "en": "{0} is larger than the {1} MiB upload limit.",
+  "fr": "{0} dépasse la limite d’envoi de {1} Mio."
+ },
+ {
+  "en": "Server marked as {0}...",
+  "fr": "Serveur marqué comme {0}…"
+ },
+ {
+  "en": "This action requires the {0} permission.",
+  "fr": "Cette action requiert la permission {0}."
+ },
+ {
+  "en": "{0} Reload the page to apply it.",
+  "fr": "{0} Rechargez la page pour l’appliquer."
+ },
+ {
+  "en": "{0} Reload the page to see it.",
+  "fr": "{0} Rechargez la page pour le voir."
+ },
+ {
+  "en": "{0} is required.",
+  "fr": "{0} est obligatoire."
+ },
+ {
+  "en": "{0} must not exceed 191 characters.",
+  "fr": "{0} ne doit pas dépasser 191 caractères."
+ },
+ {
+  "en": "{0} is already in the other list.",
+  "fr": "{0} est déjà dans l’autre liste."
+ },
+ {
+  "en": "{0} only accepts eggs tagged {1}.",
+  "fr": "{0} n’accepte que les eggs portant l’étiquette {1}."
+ },
+ {
+  "en": "{0} (does not accept this egg)",
+  "fr": "{0} (n’accepte pas cet egg)"
+ },
+ {
+  "en": "The \"{0}\" extension could not display this content.",
+  "fr": "L’extension « {0} » n’a pas pu afficher ce contenu."
+ },
+ {
+  "en": "The \"{0}\" theme could not load, so this page uses the classic theme.",
+  "fr": "Le thème « {0} » n’a pas pu se charger : cette page utilise le thème classique."
+ }
+]

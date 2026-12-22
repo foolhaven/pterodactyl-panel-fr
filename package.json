@@ -1,0 +1,14 @@
+{
+  "name": "pterodactyl-panel-fr",
+  "version": "2.0.0+fr.5",
+  "private": true,
+  "description": "Traduction française de Pterodactyl Panel 2.x (fichiers de langue, scripts de déploiement et de contrôle)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/traduction.test.js",
+    "controler": "node scripts/controler.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

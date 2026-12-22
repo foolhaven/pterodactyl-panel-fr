@@ -1,0 +1,22 @@
+{
+    "$schema": "./node_modules/@pterodactyl/sdk/manifest.schema.json",
+    "id": "traduction-fr",
+    "name": "Traduction française",
+    "version": "2.0.0+fr.5",
+    "requires": {
+        "panel": "^2.0.0",
+        "sdk": ">=2.0.0 <3.0",
+        "php": "^8.3"
+    },
+    "description": "Traduction française de l'interface du Panel 2.0.0 (partie « interface » de pterodactyl-panel-fr)",
+    "author": "Foolhaven Interactive",
+    "ui": {
+        "entry": "dist/client.js",
+        "mode": "native",
+        "prefix": "vf"
+    },
+    "provider": "Foolhaven\\TraductionFr\\FournisseurTraductionFr",
+    "autoload": {
+        "Foolhaven\\TraductionFr\\": "php"
+    }
+}
